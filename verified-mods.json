@@ -634,11 +634,11 @@
     },
     "Avalar.TF1.O2": {
         "DependencyPrefix": "Avalar-TF1_Demeter",
-        "Repository": "https://github.com/Strykus/TF1-maps-part-2",
+        "Repository": "https://github.com/Strykus/TF1-Demeter",
         "Versions": [
             {
                 "Version": "1.0.4",
-                "CommitHash": "506b273c864d681bf27f2237380830d77d9e2c0a",
+                "CommitHash": "22412b7bdeb40a70527191e2903a80c8988c226a",
                 "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Demeter-1.0.4.zip",
                 "Checksum": "1db0d65c8a32e9d96fb925306a536104c80f7be085fc884b1b57bb316a4e7379",
                 "Platform": "thunderstore"
